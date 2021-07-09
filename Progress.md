@@ -1,0 +1,2 @@
+# July 9, 2021:
+So far I have been able to create somewhat of a main menu to select either a new game or to load a previous game. Only the new game option is functional at the moment, however, I will be working on making the load functionality work in the near future. So far pieces are able to move around the board in alternating turns.
